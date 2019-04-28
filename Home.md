@@ -27,6 +27,7 @@ https://os.mbed.com/docs/mbed-os/v5.12/apis/index.html (osのバージョンに�
 ## 無線機器
 - [[twe-lite]]
 ## サーボ設定
+2019年使用したサーボ(HPS-CB700)の設定用ソフト
 - [[SBUS.PCLink]]  
 ## 基板設計
 - [[KiCad]]
