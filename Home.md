@@ -1,6 +1,10 @@
 # 初めての電装
 ## 基礎知識
-## arduino
+## arduino nano
+リファレンス:
+https://www.arduino.cc/reference/jp/
+http://www.musashinodenpa.com/arduino/ref/
+- lチカ
 ## mbed
 ## android
 ## 無線機器
