@@ -4,7 +4,7 @@
 - [[mbed complier]]
 - [[通信あれこれ]]
 ## arduino nano
-![arduino nano pin](https://github.com/AlbatrossAvionics/practice/blob/master/arduino_nano_pin.png)
+<img src="https://github.com/AlbatrossAvionics/practice/blob/master/images/arduino_nano_pin.png" width=400 height=300>
 リファレンス:  
 https://www.arduino.cc/reference/jp/  
 http://www.musashinodenpa.com/arduino/ref/  
@@ -12,7 +12,9 @@ http://www.musashinodenpa.com/arduino/ref/
 - [[lチカ]]
 - [[シリアル通信]]
 - [[サーボ]]
-## mbed
+## mbed lpc1768
+リファレンス:  
+https://os.mbed.com/docs/mbed-os/v5.12/apis/index.html
 - [[lチカ]]
 - [[シリアル通信]]
 - [[can通信]]
