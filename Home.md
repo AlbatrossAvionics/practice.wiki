@@ -6,6 +6,7 @@ https://www.arduino.cc/reference/jp/
 http://www.musashinodenpa.com/arduino/ref/  
 
 - [[lチカ]]
+- [[シリアル通信]]
 ## mbed
 ## android
 ## 無線機器
