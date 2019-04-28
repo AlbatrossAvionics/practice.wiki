@@ -1,7 +1,7 @@
 # 初めての電装
 ## 基礎知識
 ## arduino nano
-
+![arduino nano pin](https://github.com/AlbatrossAvionics/practice/blob/master/arduino_nano_pin.png)
 リファレンス:  
 https://www.arduino.cc/reference/jp/  
 http://www.musashinodenpa.com/arduino/ref/  
