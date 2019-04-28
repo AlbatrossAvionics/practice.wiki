@@ -27,6 +27,9 @@ https://os.mbed.com/docs/mbed-os/v5.12/apis/index.html (osのバージョンに�
 ## 無線機器
 - [[twe-lite]]
 ## サーボ設定
-- [[SBUS.PCLink]]
-##基板設計
+- [[SBUS.PCLink]]  
+## 基板設計
 - [[KiCad]]
+## 参考
+- https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjWzcK63vLhAhVOE4gKHfuWDwoQFjAAegQIAhAB&url=https%3A%2F%2Fos.mbed.com%2Fstudio%2F&usg=AOvVaw3CjD9tpgjX74Gfe0Sy1LFG
+- https://www.st.com/ja/development-tools/stm32cubeide.html
