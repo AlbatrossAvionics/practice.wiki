@@ -1,5 +1,6 @@
 # 初めての電装
 ## 基礎知識
+- [[arduino IDEの導入]]
 ## arduino nano
 ![arduino nano pin](https://github.com/AlbatrossAvionics/practice/blob/master/arduino_nano_pin.png)
 リファレンス:  
