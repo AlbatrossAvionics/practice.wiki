@@ -27,7 +27,7 @@ https://os.mbed.com/docs/mbed-os/v5.12/apis/index.html (osのバージョンに�
 
 ## 操舵プログラム(2019)
 ### 中央基板
-- [[main.cpp]]
+- [[main.cpp (中央)]]
 - [[control.h]]
 - [[control.cpp]]
 ### 翼端基板
