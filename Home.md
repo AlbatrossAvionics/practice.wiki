@@ -24,6 +24,14 @@ https://os.mbed.com/docs/mbed-os/v5.12/apis/index.html (osのバージョンに�
 - [[シリアル通信]]
 - [[can通信]]
 - [[サーボ]]
+
+## 操舵プログラム(2019)
+### 中央基板
+- [[main.cpp]]
+- [[control.h]]
+- [[control.cpp]]
+### 翼端基板
+- [[main.cpp]]
 ## android
 - [[flutter]]
 ## 無線機器
