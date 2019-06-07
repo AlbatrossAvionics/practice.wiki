@@ -56,6 +56,7 @@ void Control::calc(float r_input, float l_input, int r_drug, int l_drug){
     r_drug = r_drug;
     l_drug = l_drug;
 }
+
 void Control::set_data(void){
     snprintf(r_data, 20, "L%4.2f,%d", right_elebon, r_drug);
     snprintf(l_data, 20, "L%4.2f,%d", left_elebon, l_drug);
